@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nfzwa.cn/sitemap.xml
